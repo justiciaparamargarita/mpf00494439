@@ -12,6 +12,7 @@ hilo: "e2342"
 responde_a: "e2228"
 origen_email: "fuentes/emails/fiscalias.gob.ar/2021-02/kiwi-notificacion-de-archivo.e2342.eml"
 sha256: "0943a5ce8ff8231b2e773782ec7862f1366dc246a9cfdfad2a5ce65b0a844e52"
+comentario: "El mismo texto, con el mismo adjunto, se mandó el 10/02/2021 también a Galante (e2339) y a Forno (e2340); esos dos se eliminaron."
 ---
 
 Hola,
